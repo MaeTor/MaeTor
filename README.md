@@ -23,7 +23,7 @@
 | <img src="https://github.com/ParrotSec/parrot-themes/blob/master/icons/parrot-logo.png" title="ParrotOS" alt="ParrotOS" width="55" height="55"/>
 |
 
-Last update on Mon Dec 14 2026
+Last update on Wed Dec 16 2026
 
 <#days_before_new_years> days before new year
 
